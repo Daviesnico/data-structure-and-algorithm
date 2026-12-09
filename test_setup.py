@@ -1,0 +1,6 @@
+print("================================")
+print("DCOMP320 PROJECT")
+print("Data Structures and Algorithms")
+print("================================")
+print("Python is working correctly!")
+print("Project setup test successful.")
